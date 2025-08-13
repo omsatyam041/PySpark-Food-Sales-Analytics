@@ -23,3 +23,26 @@ Clean and transform the data for analysis.
 Calculate key performance indicators (KPIs) including revenue by product, customer, region, and channel, as well as order frequency and product popularity.
 
 Visualize results using Matplotlib and Seaborn for actionable business insights.
+
+
+
+# Description:
+This project focuses on developing a big data analytics solution to evaluate and optimize sales performance for a multi-channel food service business. The organization receives a high volume of orders from various sources including Swiggy, Zomato, and in-house restaurant sales, across multiple countries. Sales records are stored separately from the menu dataset, making it challenging to derive integrated insights.
+
+Using PySpark as the primary processing engine, the project ingests both datasets — menu.csv containing product details and prices, and sales.csv containing transaction records. The data is cleaned to remove formatting inconsistencies, empty columns, and invalid entries. Dates are standardized and decomposed into month, quarter, and year components to enable time-series analysis.
+
+A join operation between the sales and menu datasets enriches transactional records with product names and prices, allowing for comprehensive revenue calculations. Key performance indicators (KPIs) are computed, including:
+
+Total revenue by customer, product, country, and order source.
+
+Order frequency per customer.
+
+Monthly, quarterly, and yearly sales trends.
+
+Identification of top-selling products by both order count and revenue.
+
+The aggregated results are visualized using Matplotlib and Seaborn to produce clear, actionable charts. These visualizations enable stakeholders to quickly identify high-value customers, popular items, seasonal sales patterns, and performance differences across channels and geographies.
+
+This end-to-end solution demonstrates the power of PySpark for scalable data processing, ensuring that the system can handle large datasets efficiently while producing business-ready insights. The project delivers a repeatable analytics workflow that can be integrated into regular reporting cycles, enabling data-driven decision-making for product strategy, marketing, and operations.
+
+Technologies Used: PySpark, Python, Matplotlib, Seaborn, Pandas
